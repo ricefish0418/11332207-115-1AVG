@@ -44,9 +44,137 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u534A\u5973_\u65E5\u5E38"
+      - "\u827E\u8389"
+      - "\u65E5\u5E38"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u5973_\u65E5\u5E38.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u534A\u5973_\u601D\u8003"
+      - "\u827E\u8389"
+      - "\u601D\u8003"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u5973_\u601D\u8003.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u534A\u5973_\u5BB3\u6015"
+      - "\u827E\u8389"
+      - "\u5BB3\u6015"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u5973_\u5BB3\u6015.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u534A\u5973_\u9A5A\u8A1D"
+      - "\u827E\u8389"
+      - "\u9A5A\u8A1D"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u5973_\u9A5A\u8A1D.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u534A\u7537_\u65E5\u5E38"
+      - "\u9867\u8A00"
+      - "\u65E5\u5E38"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u7537_\u65E5\u5E38.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u534A\u7537_\u601D\u8003"
+      - "\u9867\u8A00"
+      - "\u601D\u8003"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u7537_\u601D\u8003.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u534A\u7537_\u76BA\u7709"
+      - "\u9867\u8A00"
+      - "\u76BA\u7709"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u7537_\u76BA\u7709.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u534A\u7537_\u7A31\u8B9A"
+      - "\u9867\u8A00"
+      - "\u7A31\u8B9A"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u534A\u7537_\u7A31\u8B9A.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/fish/Scenarios/fish.xls:Character
     type: 1
-    textLength: 166
+    textLength: 326
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: ad9a4cace1f8ecb458273682ef8fdf0c, type: 3}
   - rows:
@@ -72,9 +200,144 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u8D70\u5ECA"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8D70\u5ECA.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u7167\u7247"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7167\u7247.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u76E1\u982D"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u76E1\u982D.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u958B\u9580"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u958B\u9580.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u65E5\u8A18"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u65E5\u8A18.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u9ED1\u6697"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9ED1\u6697.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u6123\u4F4F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6123\u4F4F.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u5C55\u793A"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C55\u793A.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - "\u6700\u5F8C"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6700\u5F8C.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/fish/Scenarios/fish.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 202
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: ad9a4cace1f8ecb458273682ef8fdf0c, type: 3}
   - rows:
@@ -115,9 +378,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -80
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/fish/Scenarios/fish.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: ad9a4cace1f8ecb458273682ef8fdf0c, type: 3}
   - rows:
