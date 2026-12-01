@@ -54,7 +54,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u5973_\u65E5\u5E38.png"
       isEmpty: 0
@@ -70,7 +70,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u5973_\u601D\u8003.png"
       isEmpty: 0
@@ -86,7 +86,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u5973_\u5BB3\u6015.png"
       isEmpty: 0
@@ -102,7 +102,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u5973_\u9A5A\u8A1D.png"
       isEmpty: 0
@@ -118,7 +118,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u7537_\u65E5\u5E38.png"
       isEmpty: 0
@@ -134,7 +134,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u7537_\u601D\u8003.png"
       isEmpty: 0
@@ -150,7 +150,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u7537_\u76BA\u7709.png"
       isEmpty: 0
@@ -166,7 +166,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .7
       - 
       - "\u534A\u7537_\u7A31\u8B9A.png"
       isEmpty: 0
@@ -394,7 +394,7 @@ MonoBehaviour:
       strings:
       - "\u5DE6\u908A"
       - Character
-      - -300
+      - -400
       - -80
       - 190
       isEmpty: 0
@@ -405,7 +405,7 @@ MonoBehaviour:
       strings:
       - "\u53F3\u908A"
       - Character
-      - 300
+      - 400
       - -80
       - 190
       isEmpty: 0
