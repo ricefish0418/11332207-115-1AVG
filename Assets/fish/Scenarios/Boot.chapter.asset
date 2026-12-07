@@ -57,6 +57,14 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u5973_\u65E5\u5E38.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5973_\u65E5\u5E38"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,6 +81,14 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u5973_\u601D\u8003.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5973_\u601D\u8003"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -89,6 +105,14 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u5973_\u5BB3\u6015.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5973_\u5BB3\u6015"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,6 +129,14 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u5973_\u9A5A\u8A1D.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5973_\u9A5A\u8A1D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -121,6 +153,14 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u7537_\u65E5\u5E38.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u7537_\u65E5\u5E38"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -137,6 +177,14 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u7537_\u601D\u8003.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u7537_\u601D\u8003"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -153,6 +201,14 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u7537_\u76BA\u7709.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u7537_\u76BA\u7709"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -169,12 +225,20 @@ MonoBehaviour:
       - .7
       - 
       - "\u534A\u7537_\u7A31\u8B9A.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u7537_\u7A31\u8B9A"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/fish/Scenarios/fish.xls:Character
     type: 1
-    textLength: 326
+    textLength: 406
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: ad9a4cace1f8ecb458273682ef8fdf0c, type: 3}
   - rows:
