@@ -699,9 +699,144 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 30
+      debugIndex: 30
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6253\u958B"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 31
+      debugIndex: 31
+      strings:
+      - CG02
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u80CC\u9762"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 32
+      debugIndex: 32
+      strings:
+      - CG03
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C55\u793A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 33
+      debugIndex: 33
+      strings:
+      - CG04
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5BC6\u78BC"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 34
+      debugIndex: 34
+      strings:
+      - CG05
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7B2C\u4E8C"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 35
+      debugIndex: 35
+      strings:
+      - CG06
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6A5F\u5BC6"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 36
+      debugIndex: 36
+      strings:
+      - CG07
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8B66\u544A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 37
+      strings:
+      - CG08
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9867\u8A00"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 38
+      debugIndex: 38
+      strings:
+      - CG09
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7167\u7247"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/fish/Scenarios/fish.xls:Texture
     type: 1
-    textLength: 441
+    textLength: 540
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: ad9a4cace1f8ecb458273682ef8fdf0c, type: 3}
   - rows:
@@ -944,9 +1079,49 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM1
+      - BGM1
+      - Bgm
+      - BGM1.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - BGM2
+      - BGM2
+      - Bgm
+      - BGM2.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - BGM3
+      - BGM3
+      - Bgm
+      - BGM3.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - BGM4
+      - BGM4
+      - Bgm
+      - BGM4.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/fish/Scenarios/fish.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 113
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: ad9a4cace1f8ecb458273682ef8fdf0c, type: 3}
   - rows:
